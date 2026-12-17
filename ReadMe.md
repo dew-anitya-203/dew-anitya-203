@@ -1,4 +1,4 @@
-# 💫 About Me:
+
 Data Science student passionate about Python, problem-solving, analytics and building meaningful projects.
 
 
